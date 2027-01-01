@@ -458,6 +458,7 @@ class VectorStore:
             result = self.collection.get(
                 where={"source": source},
                 include=["metadatas"],
+                include=[],
             )
             if not result["ids"]:
                 return 0
